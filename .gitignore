@@ -1,0 +1,14 @@
+node_modules/
+work/
+out/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.cues.json
+.montage-*/
+__pycache__/
+.env
+# logos stay in ~/.claude/video-brands
+brands/charcho/*.svg

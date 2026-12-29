@@ -1,0 +1,16 @@
+{
+  "brand": "charcho",
+  "size": "9:16",
+  "fps": 30,
+  "scenes": [
+    { "type": "title", "duration": 2.6, "eyebrow": "ბათუმი", "title": "ერთი ნივთი, ერთი ამბავი", "text": "ხელნაკეთი სამკაული და ტყავი" },
+    { "type": "code", "file": "orbit.js", "duration": 2.4, "tone": "light", "transition": "iris" },
+    { "type": "split", "image": "picture.svg", "duration": 2.8, "tone": "brand", "transition": "up", "eyebrow": "სახელოსნო", "title": "ქვა, ვერცხლი, მოთმინება", "text": "თითოეულ ნივთს ერთი ადამიანი აკეთებს." },
+    { "type": "product", "image": "picture.svg", "duration": 2.8, "tone": "page", "transition": "slide", "eyebrow": "ბეჭედი", "title": "ნიმუშის სახელი", "price": "120 ₾", "oldPrice": "150 ₾" },
+    { "type": "list", "duration": 3, "tone": "surface", "title": "როგორ მოვუაროთ", "items": ["შეინახე მშრალად", "მოერიდე სუნამოს", "გაწმინდე რბილი ქსოვილით"] },
+    { "type": "stat", "duration": 2.4, "value": 104, "text": "ქვის ამბავი ჩვენს ბლოგში", "transition": "wipe" },
+    { "type": "chart", "duration": 2.8, "tone": "page", "title": "ნიმუშის მონაცემები", "suffix": "%", "highlight": 0, "data": [{ "label": "ბეჭედი", "value": 42 }, { "label": "საყურე", "value": 31 }, { "label": "ყელსაბამი", "value": 18 }], "source": "გამოგონილი რიცხვები, მხოლოდ მაგალითისთვის" },
+    { "type": "quote", "duration": 2.6, "tone": "ink", "text": "ლამაზი ნივთი ნელა კეთდება.", "by": "ნიმუშის ციტატა" },
+    { "type": "logo", "duration": 2.4, "text": "ბათუმი" }
+  ]
+}

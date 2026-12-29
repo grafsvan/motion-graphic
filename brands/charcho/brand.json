@@ -1,0 +1,23 @@
+{
+  "name": "ჩარჩო",
+  "url": "charcho.art",
+  "logo": "",
+  "logoLight": "",
+  "colors": {
+    "primary": "#3E1F44",
+    "primary2": "#5F286C",
+    "light": "#FFF9DA",
+    "page": "#FFFCF0",
+    "surface": "#F7F1E3",
+    "line": "#EDE4D3",
+    "ink": "#231F20",
+    "muted": "#6E6A67",
+    "accent": "#B8913A"
+  },
+  "font": "FiraGO",
+  "rules": [
+    "Georgian text is never set in capitals (Mtavruli).",
+    "The accent (brass) is for thin lines and small marks, never for text.",
+    "Show the real product photo. Never generate or alter the jewellery itself."
+  ]
+}
